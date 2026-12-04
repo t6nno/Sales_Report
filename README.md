@@ -1,2 +1,4 @@
-# Sales_Report
-Mock sales report created in PowerBI for a fictional company as a part of Data Analytics course.
+# Sales Report
+Sales report created in PowerBI for a fictional company as a part of Data Analytics course.
+
+## Problem
